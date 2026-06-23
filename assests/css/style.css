@@ -1,0 +1,34 @@
+body{
+    background-color: black;
+}
+
+.card-header h3{
+    height: 45px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.header{
+    width: 100%;
+    height: 45px;
+    background-color: blanchedalmond;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+.card-header{
+    background-color: beige;
+}
+
+.spinner{
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
